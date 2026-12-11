@@ -1,0 +1,1426 @@
+{
+  "settings": {
+    "show_explanation": true,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "show_progress": true
+  },
+  "questions": [
+    {
+      "id": "dasp_q1",
+      "type": "single_choice",
+      "question": "¿Cuál de los siguientes no es un objetivo de la ciencia de datos?",
+      "options": [
+        "Mejora de la toma de decisiones",
+        "Predicción de tendencias futuras",
+        "Incremento de la burocracia",
+        "Optimización de procesos"
+      ],
+      "correct_answer": "Incremento de la burocracia",
+      "explanation": "La ciencia de datos y el análisis buscan mejorar la toma de decisiones, predecir tendencias y optimizar procesos, no generar burocracia.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 1,
+        "correct_letter": "C"
+      },
+      "correct_index": 2
+    },
+    {
+      "id": "dasp_q2",
+      "type": "true_false",
+      "question": "La principal diferencia entre dato e información es que el dato es un hecho sin procesar y la información es un dato procesado y contextualizado.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Verdadero",
+      "explanation": "Un dato es un valor sin procesar ni contexto, mientras que la información surge al procesarlo e interpretarlo con significado.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 2,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q3",
+      "type": "single_choice",
+      "question": "¿Cuál es la principal ventaja del cloud computing en la gestión de datos?",
+      "options": [
+        "Requiere la compra de hardware especializado y costoso.",
+        "Reduce la necesidad de medidas de seguridad.",
+        "Proporcionar una plataforma flexible y escalable para almacenar y acceder a grandes volúmenes de datos.",
+        "Limita el acceso a los datos a una ubicación física específica."
+      ],
+      "correct_answer": "Proporcionar una plataforma flexible y escalable para almacenar y acceder a grandes volúmenes de datos.",
+      "explanation": "El cloud computing ofrece escalabilidad, flexibilidad y eficiencia sin requerir mantener infraestructura física propia.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 3,
+        "correct_letter": "C"
+      },
+      "correct_index": 2
+    },
+    {
+      "id": "dasp_q4",
+      "type": "true_false",
+      "question": "El análisis de datos implica el uso de algoritmos de machine learning para extraer insights de los datos.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Verdadero",
+      "explanation": "El análisis de datos y el machine learning se vinculan estrechamente dentro de la ciencia de datos para extraer conocimiento e insights.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 4,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q5",
+      "type": "single_choice",
+      "question": "¿Qué es la automatización en el contexto de las tecnologías habilitadoras digitales?",
+      "options": [
+        "El diseño de interfaces de usuario intuitivas.",
+        "La creación de redes sociales.",
+        "La gestión de bases de datos.",
+        "El uso de tecnologías para realizar tareas repetitivas sin intervención humana."
+      ],
+      "correct_answer": "El uso de tecnologías para realizar tareas repetitivas sin intervención humana.",
+      "explanation": "La automatización mediante tecnologías digitales agiliza procesos repetitivos, reduce errores y libera recursos.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 5,
+        "correct_letter": "D"
+      },
+      "correct_index": 3
+    },
+    {
+      "id": "dasp_q6",
+      "type": "single_choice",
+      "question": "¿Cuál es el objetivo principal del edge computing?",
+      "options": [
+        "Almacenar todos los datos en la nube.",
+        "Aumentar la capacidad de almacenamiento local.",
+        "Procesar datos localmente para reducir la latencia y mejorar la velocidad de respuesta.",
+        "Reducir el uso de energía de los dispositivos."
+      ],
+      "correct_answer": "Procesar datos localmente para reducir la latencia y mejorar la velocidad de respuesta.",
+      "explanation": "Procesar los datos localmente cerca de donde se generan reduce la latencia y mejora los tiempos de respuesta.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 6,
+        "correct_letter": "C"
+      },
+      "correct_index": 2
+    },
+    {
+      "id": "dasp_q7",
+      "type": "single_choice",
+      "question": "¿Qué es el machine learning?",
+      "options": [
+        "Un tipo de base de datos relacional.",
+        "Un método para almacenar datos en la nube.",
+        "Un software para crear páginas web.",
+        "Una técnica de IA que permite a los sistemas aprender y mejorar automáticamente a partir de la experiencia."
+      ],
+      "correct_answer": "Una técnica de IA que permite a los sistemas aprender y mejorar automáticamente a partir de la experiencia.",
+      "explanation": "El machine learning permite a las máquinas aprender de los datos y mejorar su rendimiento con la experiencia sin codificar reglas rígidas.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 7,
+        "correct_letter": "D"
+      },
+      "correct_index": 3
+    },
+    {
+      "id": "dasp_q8",
+      "type": "single_choice",
+      "question": "¿Cuál de las siguientes es una característica clave del edge computing?",
+      "options": [
+        "Uso exclusivo de servidores en la nube.",
+        "Almacenamiento centralizado de datos.",
+        "Procesamiento en centros de datos remotos.",
+        "Procesamiento de datos cerca de la fuente de generación."
+      ],
+      "correct_answer": "Procesamiento de datos cerca de la fuente de generación.",
+      "explanation": "A diferencia del procesamiento exclusivamente centralizado o en la nube, el edge computing acerca el cómputo al origen de los datos.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 8,
+        "correct_letter": "D"
+      },
+      "correct_index": 3
+    },
+    {
+      "id": "dasp_q9",
+      "type": "single_choice",
+      "question": "¿Cómo se relaciona el Big Data con el análisis de datos?",
+      "options": [
+        "El análisis de datos no se aplica al Big Data.",
+        "Son conceptos completamente independientes.",
+        "El Big Data reemplaza la necesidad de análisis de datos.",
+        "Big Data proporciona los datos masivos que el análisis de datos procesa para obtener información útil."
+      ],
+      "correct_answer": "Big Data proporciona los datos masivos que el análisis de datos procesa para obtener información útil.",
+      "explanation": "El Big Data aporta los grandes volúmenes y variedades de datos, y el análisis los inspecciona, limpia y modela para extraer conclusiones.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 9,
+        "correct_letter": "D"
+      },
+      "correct_index": 3
+    },
+    {
+      "id": "dasp_q10",
+      "type": "true_false",
+      "question": "La ciberseguridad es crucial para proteger los datos contra accesos no autorizados y garantizar la privacidad.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Verdadero",
+      "explanation": "La ciberseguridad es esencial para proteger datos y privacidad en entornos digitales y en la nube.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 10,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q11",
+      "type": "single_choice",
+      "question": "¿En qué sector se aplica comúnmente la inteligencia artificial?",
+      "options": [
+        "Agricultura",
+        "Construcción",
+        "Transporte",
+        "Salud"
+      ],
+      "correct_answer": "Salud",
+      "explanation": "Se destacan aplicaciones relevantes de la IA en el ámbito sanitario (diagnóstico médico, análisis de imágenes médicas, predicción de enfermedades).",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 11,
+        "correct_letter": "D"
+      },
+      "correct_index": 3
+    },
+    {
+      "id": "dasp_q12",
+      "type": "true_false",
+      "question": "El almacenamiento en la nube no requiere medidas de seguridad adicionales, ya que los proveedores de la nube se encargan de todo.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Falso",
+      "explanation": "El almacenamiento en la nube sí requiere medidas de seguridad, privacidad, cifrado y control de accesos robustas.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 12,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q13",
+      "type": "true_false",
+      "question": "La transformación digital puede llevar a una mayor satisfacción del cliente debido a la mejora en los productos y servicios.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Verdadero",
+      "explanation": "La transformación digital y las THD mejoran la eficiencia operativa, reducen costes y elevan la experiencia y satisfacción del cliente.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 13,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q14",
+      "type": "single_choice",
+      "question": "¿Cuál de las siguientes no es una característica del Big Data?",
+      "options": [
+        "Volumen",
+        "Variedad",
+        "Virtualidad",
+        "Velocidad"
+      ],
+      "correct_answer": "Virtualidad",
+      "explanation": "Las características propias del Big Data son las 5 Vs: Volumen, Velocidad, Variedad, Veracidad y Valor.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 14,
+        "correct_letter": "C"
+      },
+      "correct_index": 2
+    },
+    {
+      "id": "dasp_q15",
+      "type": "single_choice",
+      "question": "¿Cómo afecta la transformación digital a la relación con los clientes?",
+      "options": [
+        "Limita la comunicación con los clientes.",
+        "Aumenta la distancia entre la empresa y los clientes.",
+        "Reduce la calidad del servicio al cliente.",
+        "Permite la personalización de productos y servicios basados en análisis de datos."
+      ],
+      "correct_answer": "Permite la personalización de productos y servicios basados en análisis de datos.",
+      "explanation": "Analizar datos de usuarios y comportamiento permite ofrecer productos y servicios más personalizados.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 15,
+        "correct_letter": "D"
+      },
+      "correct_index": 3
+    },
+    {
+      "id": "dasp_q16",
+      "type": "single_choice",
+      "question": "¿Qué es el análisis de datos?",
+      "options": [
+        "El proceso de inspeccionar, limpiar y modelar datos con el objetivo de descubrir información útil.",
+        "El almacenamiento de datos en bases de datos.",
+        "La recolección de datos de diversas fuentes.",
+        "La eliminación de datos redundantes."
+      ],
+      "correct_answer": "El proceso de inspeccionar, limpiar y modelar datos con el objetivo de descubrir información útil.",
+      "explanation": "Es la definición exacta de Análisis de Datos: inspeccionar, limpiar y modelar datos para descubrir información útil.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 16,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q17",
+      "type": "single_choice",
+      "question": "¿Cuál es un beneficio clave del almacenamiento en la nube (cloud computing) en el contexto de la transformación digital?",
+      "options": [
+        "Aumento de la dependencia de hardware local.",
+        "Escalabilidad",
+        "Mayor complejidad en la gestión de datos.",
+        "Costes de mantenimiento elevados."
+      ],
+      "correct_answer": "Escalabilidad",
+      "explanation": "La escalabilidad y flexibilidad para ajustar recursos según la demanda es una de las ventajas centrales del cloud computing.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 17,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q18",
+      "type": "single_choice",
+      "question": "¿Cuál es el primer paso en el ciclo de vida de los datos?",
+      "options": [
+        "Compartición",
+        "Almacenamiento",
+        "Procesamiento",
+        "Creación"
+      ],
+      "correct_answer": "Creación",
+      "explanation": "Todo dato debe crearse, generarse o captarse antes de almacenarse, procesarse, compartirse o eliminarse.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 18,
+        "correct_letter": "D"
+      },
+      "correct_index": 3
+    },
+    {
+      "id": "dasp_q19",
+      "type": "true_false",
+      "question": "El edge computing reemplaza completamente la necesidad de cloud computing.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Falso",
+      "explanation": "El edge computing y la computación en la nube se complementan en arquitecturas distribuidas.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 19,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q20",
+      "type": "single_choice",
+      "question": "¿Qué herramienta se utiliza comúnmente para el desarrollo de modelos de inteligencia artificial?",
+      "options": [
+        "Microsoft Word",
+        "Adobe Photoshop",
+        "AutoCAD",
+        "TensorFlow"
+      ],
+      "correct_answer": "TensorFlow",
+      "explanation": "TensorFlow es una de las bibliotecas/herramientas habituales para desarrollar modelos de IA y machine learning.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 20,
+        "correct_letter": "D"
+      },
+      "correct_index": 3
+    },
+    {
+      "id": "dasp_q21",
+      "type": "single_choice",
+      "question": "¿Cuál es uno de los beneficios de la automatización impulsada por IA en las empresas?",
+      "options": [
+        "Reducción de errores y aumento de la eficiencia.",
+        "Disminución de la productividad.",
+        "Incremento de los costes operativos.",
+        "Aumento de las tareas manuales."
+      ],
+      "correct_answer": "Reducción de errores y aumento de la eficiencia.",
+      "explanation": "La automatización y la IA ayudan a disminuir errores, ahorrar tiempo y aumentar la eficiencia operativa.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 21,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q22",
+      "type": "single_choice",
+      "question": "¿Qué papel juega la ciberseguridad en el ciclo de vida de los datos?",
+      "options": [
+        "Aumento de la latencia en el procesamiento de datos.",
+        "Eliminación de datos obsoletos.",
+        "Optimización del almacenamiento en la nube.",
+        "Protección contra accesos no autorizados y ataques cibernéticos."
+      ],
+      "correct_answer": "Protección contra accesos no autorizados y ataques cibernéticos.",
+      "explanation": "La ciberseguridad defiende redes, sistemas y datos frente a accesos no autorizados, ciberataques y brechas.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 22,
+        "correct_letter": "D"
+      },
+      "correct_index": 3
+    },
+    {
+      "id": "dasp_q23",
+      "type": "single_choice",
+      "question": "¿Cuál es el impacto del machine learning en la ciencia de datos?",
+      "options": [
+        "Permite el análisis de grandes volúmenes de datos para identificar patrones y hacer predicciones.",
+        "Limita la capacidad de procesar datos no estructurados.",
+        "Disminuye la precisión de los modelos predictivos.",
+        "Reduce la necesidad de almacenar datos."
+      ],
+      "correct_answer": "Permite el análisis de grandes volúmenes de datos para identificar patrones y hacer predicciones.",
+      "explanation": "El machine learning y el análisis avanzado permiten detectar patrones y realizar predicciones a partir de grandes conjuntos de datos.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 23,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q24",
+      "type": "true_false",
+      "question": "Las tecnologías de Big Data siempre reducen los costes operativos de una empresa.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Falso",
+      "explanation": "No siempre reducen los costes operativos de forma automática; influyen la inversión inicial, el mantenimiento, el consumo energético o la gestión de infraestructuras.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 24,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q25",
+      "type": "true_false",
+      "question": "El ciclo de vida de los datos termina en la fase de almacenamiento.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Falso",
+      "explanation": "El ciclo de vida del dato también contempla fases posteriores como el procesamiento, uso/compartición, archivado o eliminación segura.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 25,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q26",
+      "type": "single_choice",
+      "question": "¿Qué lenguaje de programación es ampliamente utilizado en ciencia de datos y machine learning?",
+      "options": [
+        "HTML",
+        "Python",
+        "PHP",
+        "CSS"
+      ],
+      "correct_answer": "Python",
+      "explanation": "Python es uno de los lenguajes de programación más extendidos en ciencia de datos, machine learning e inteligencia artificial.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 26,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q27",
+      "type": "true_false",
+      "question": "El Big Data se refiere únicamente al volumen de datos, sin importar la velocidad o variedad.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Falso",
+      "explanation": "El Big Data se define por las 5 Vs: volumen, velocidad, variedad, veracidad y valor.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 27,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q28",
+      "type": "single_choice",
+      "question": "¿Cuál de los siguientes no es un beneficio de la transformación digital?",
+      "options": [
+        "Mejora en la eficiencia operativa.",
+        "Reducción de costes.",
+        "Incremento de la burocracia.",
+        "Mayor satisfacción del cliente."
+      ],
+      "correct_answer": "Incremento de la burocracia.",
+      "explanation": "La transformación digital busca agilidad, eficiencia operativa, reducción de costes y mayor satisfacción del cliente, no más burocracia.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 28,
+        "correct_letter": "C"
+      },
+      "correct_index": 2
+    },
+    {
+      "id": "dasp_q29",
+      "type": "true_false",
+      "question": "La inteligencia artificial (IA) solo se utiliza en aplicaciones de robótica.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Falso",
+      "explanation": "La IA se aplica en numerosos ámbitos además de la robótica: medicina, finanzas, atención al cliente, sistemas de recomendación, visión artificial, etc.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 29,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q30",
+      "type": "single_choice",
+      "question": "¿Qué tecnología se utiliza para descubrir patrones y tendencias en grandes conjuntos de datos?",
+      "options": [
+        "Análisis de datos",
+        "Almacenamiento en la nube",
+        "Seguridad informática",
+        "Redes neuronales"
+      ],
+      "correct_answer": "Análisis de datos",
+      "explanation": "El análisis de datos se utiliza para inspeccionar, limpiar y modelar conjuntos de datos con el fin de descubrir patrones, tendencias e información útil.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 30,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q31",
+      "type": "single_choice",
+      "question": "¿En qué consiste esencialmente el proceso de digitalización?",
+      "options": [
+        "En la compra exclusiva de maquinaria industrial nueva.",
+        "En convertir información y datos analógicos en formato digital (ceros y unos) para facilitar su almacenamiento, procesamiento y transmisión.",
+        "En eliminar todos los departamentos administrativos de una empresa.",
+        "En sustituir las redes internas por archivos en papel."
+      ],
+      "correct_answer": "En convertir información y datos analógicos en formato digital (ceros y unos) para facilitar su almacenamiento, procesamiento y transmisión.",
+      "explanation": "La digitalización es el proceso de convertir información analógica en digital (ceros y unos) para que pueda almacenarse, procesarse y transmitirse electrónicamente, transformando además los procesos empresariales.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 31,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q32",
+      "type": "true_false",
+      "question": "La digitalización se limita únicamente a cambiar documentos de formato físico a digital, sin alterar la cultura empresarial ni la forma de relacionarse con los clientes.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Falso",
+      "explanation": "Va mucho más allá de la simple conversión de formato; implica una transformación profunda de la cultura organizacional, los modelos de negocio y la interacción con clientes y socios.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 32,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q33",
+      "type": "single_choice",
+      "question": "Según el cronograma histórico de la digitalización del temario, ¿qué hito tuvo lugar en 1947?",
+      "options": [
+        "La invención de la World Wide Web.",
+        "El nacimiento de Internet.",
+        "La invención del transistor.",
+        "La explosión de datos (Big Data)."
+      ],
+      "correct_answer": "La invención del transistor.",
+      "explanation": "El cronograma sitúa en 1947 la invención del transistor, seguida del circuito integrado (1958), el nacimiento de Internet (1969) y el primer microprocesador (1971).",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 33,
+        "correct_letter": "C"
+      },
+      "correct_index": 2
+    },
+    {
+      "id": "dasp_q34",
+      "type": "single_choice",
+      "question": "¿Qué hito histórico de los años 2010 se identifica como clave para impulsar la era de la inteligencia artificial y el aprendizaje automático?",
+      "options": [
+        "El auge de los smartphones.",
+        "La creación del primer microprocesador.",
+        "La explosión de datos (Big Data).",
+        "La era de la computadora personal."
+      ],
+      "correct_answer": "La explosión de datos (Big Data).",
+      "explanation": "La explosión de datos (Big Data) en la década de 2010 permitió recoger, almacenar y analizar volúmenes masivos de datos necesarios para entrenar y desplegar sistemas de IA y aprendizaje automático.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 34,
+        "correct_letter": "C"
+      },
+      "correct_index": 2
+    },
+    {
+      "id": "dasp_q35",
+      "type": "single_choice",
+      "question": "¿Cuál de los siguientes es un impacto directo de la digitalización en las cadenas de suministro?",
+      "options": [
+        "Aumentar los tiempos de inactividad para revisar inventarios manualmente.",
+        "Eliminar la trazabilidad de los productos.",
+        "Prever demandas y gestionar inventarios de forma proactiva mediante sensores IoT, analítica de datos e IA.",
+        "Limitar las ventas exclusivamente al mercado local."
+      ],
+      "correct_answer": "Prever demandas y gestionar inventarios de forma proactiva mediante sensores IoT, analítica de datos e IA.",
+      "explanation": "Las cadenas de suministro inteligentes emplean sensores IoT, analítica de datos e IA para mejorar la transparencia, la trazabilidad, la previsión de demanda y la gestión de inventarios.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 35,
+        "correct_letter": "C"
+      },
+      "correct_index": 2
+    },
+    {
+      "id": "dasp_q36",
+      "type": "single_choice",
+      "question": "¿Cómo influye la transformación digital en la estructura organizativa de las empresas?",
+      "options": [
+        "Refuerza las jerarquías rígidas y centraliza todas las decisiones en un único mando.",
+        "Promueve estructuras más planas y flexibles con equipos multidisciplinarios autónomos.",
+        "Reduce la necesidad de formación y desarrollo de competencias digitales.",
+        "Evita la experimentación y el intercambio de conocimientos entre áreas."
+      ],
+      "correct_answer": "Promueve estructuras más planas y flexibles con equipos multidisciplinarios autónomos.",
+      "explanation": "La transformación digital impulsa estructuras organizativas más planas y flexibles que agilizan la toma de decisiones y fomentan equipos multidisciplinarios.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 36,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q37",
+      "type": "single_choice",
+      "question": "¿Cuál de los siguientes elementos se señala como un desafío de la digitalización para las empresas?",
+      "options": [
+        "La mejora en la eficiencia operativa.",
+        "El acceso a nuevos mercados globales.",
+        "La resistencia al cambio organizacional y la inversión inicial requerida.",
+        "La personalización de productos y servicios."
+      ],
+      "correct_answer": "La resistencia al cambio organizacional y la inversión inicial requerida.",
+      "explanation": "Entre los principales desafíos destacan la seguridad de la información, la brecha digital, la resistencia al cambio organizacional, la inversión inicial y el cumplimiento normativo.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 37,
+        "correct_letter": "C"
+      },
+      "correct_index": 2
+    },
+    {
+      "id": "dasp_q38",
+      "type": "single_choice",
+      "question": "En los casos reales de transformación digital citados en el temario, ¿qué tecnología integró IKEA en su aplicación IKEA Place para mejorar la experiencia de compra?",
+      "options": [
+        "Blockchain para pagos internacionales.",
+        "Realidad aumentada para visualizar muebles en el hogar antes de comprar.",
+        "Robots autónomos de reparto a domicilio.",
+        "Sistemas SCADA de control industrial."
+      ],
+      "correct_answer": "Realidad aumentada para visualizar muebles en el hogar antes de comprar.",
+      "explanation": "IKEA integró realidad aumentada en IKEA Place para permitir a los clientes ver cómo quedarían los muebles en sus propios hogares antes de comprarlos.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 38,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q39",
+      "type": "single_choice",
+      "question": "¿Cuál es el enfoque principal de la Tecnología de la Información (IT)?",
+      "options": [
+        "El control físico directo de motores y líneas de ensamblaje.",
+        "El procesamiento, almacenamiento, transmisión y seguridad de datos e información.",
+        "La supervisión mecánica de válvulas y sensores en planta.",
+        "La sustitución del mantenimiento preventivo de maquinaria pesada."
+      ],
+      "correct_answer": "El procesamiento, almacenamiento, transmisión y seguridad de datos e información.",
+      "explanation": "IT se refiere al uso de sistemas computacionales, software y redes para procesar, almacenar, transmitir y proteger datos e información.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 39,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q40",
+      "type": "single_choice",
+      "question": "¿Qué abarca la Tecnología de Operaciones (OT)?",
+      "options": [
+        "Exclusivamente las campañas de marketing digital y redes sociales.",
+        "El hardware y software dedicado al control y monitoreo de dispositivos y procesos físicos.",
+        "La contabilidad financiera y la gestión de nóminas.",
+        "El correo electrónico corporativo y las herramientas ofimáticas."
+      ],
+      "correct_answer": "El hardware y software dedicado al control y monitoreo de dispositivos y procesos físicos.",
+      "explanation": "OT implica el hardware y software dedicados a supervisar, controlar y automatizar dispositivos físicos y procesos operativos o de producción.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 40,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q41",
+      "type": "single_choice",
+      "question": "¿Cuál de los siguientes es un ejemplo característico de un sistema en entorno OT?",
+      "options": [
+        "Un sistema CRM para gestionar campañas de ventas.",
+        "Un sistema SCADA para monitorear y controlar procesos de producción en tiempo real.",
+        "Una plataforma de correo electrónico corporativo.",
+        "Una aplicación de nóminas de Recursos Humanos."
+      ],
+      "correct_answer": "Un sistema SCADA para monitorear y controlar procesos de producción en tiempo real.",
+      "explanation": "Los sistemas SCADA recopilan datos de sensores en la maquinaria y controlan procesos físicos de producción en tiempo real, siendo un ejemplo típico de OT.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 411,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q42",
+      "type": "true_false",
+      "question": "En los entornos OT, las actualizaciones y cambios tecnológicos se realizan de forma muy rápida sin preocuparse por posibles interrupciones en la producción.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Falso",
+      "explanation": "A diferencia de IT, en OT la innovación y las actualizaciones son cautelosas porque se priorizan la estabilidad, la fiabilidad, la continuidad operativa y la seguridad física.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 412,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q43",
+      "type": "single_choice",
+      "question": "¿Cuál es la prioridad principal en materia de seguridad dentro de un entorno OT?",
+      "options": [
+        "La seguridad operacional: garantizar la continuidad de los procesos productivos y la seguridad física.",
+        "Únicamente el cifrado de correos electrónicos comerciales.",
+        "La gestión de licencias de software de diseño gráfico.",
+        "La segmentación de clientes en redes sociales."
+      ],
+      "correct_answer": "La seguridad operacional: garantizar la continuidad de los procesos productivos y la seguridad física.",
+      "explanation": "Mientras IT prioriza la confidencialidad e integridad de los datos (ciberseguridad), OT prioriza la seguridad operacional, la integridad de los sistemas de control y la continuidad física sin fallos.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 413,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q44",
+      "type": "true_false",
+      "question": "Dado que IT y OT tienen objetivos distintos, deben gestionar su ciberseguridad de forma totalmente aislada y sin coordinación.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Falso",
+      "explanation": "Con la convergencia IT/OT, las vulnerabilidades en un entorno pueden afectar al otro, por lo que es indispensable una estrategia de ciberseguridad integral y coordinada.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 414,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q45",
+      "type": "single_choice",
+      "question": "¿Qué tecnología ha sido un impulsor clave de la convergencia IT/OT al permitir recoger datos en tiempo real desde sensores distribuidos?",
+      "options": [
+        "El procesamiento de textos tradicional.",
+        "El Internet de las Cosas (IoT).",
+        "La impresión offset.",
+        "Los archivos físicos descentralizados."
+      ],
+      "correct_answer": "El Internet de las Cosas (IoT).",
+      "explanation": "El auge del IoT permite capturar datos en tiempo real desde sensores y dispositivos físicos (OT) e integrarlos con sistemas de análisis y gestión (IT).",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 415,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q46",
+      "type": "single_choice",
+      "question": "¿Qué se entiende por 'digitalización de extremo a extremo'?",
+      "options": [
+        "Digitalizar únicamente el departamento de atención al cliente.",
+        "Realizar todas las actividades de una organización mediante herramientas digitales, desde el inicio de un proyecto hasta la entrega del producto o servicio final.",
+        "Sustituir todos los servidores por almacenamiento local sin red.",
+        "Digitalizar solo las facturas emitidas a proveedores."
+      ],
+      "correct_answer": "Realizar todas las actividades de una organización mediante herramientas digitales, desde el inicio de un proyecto hasta la entrega del producto o servicio final.",
+      "explanation": "La digitalización de extremo a extremo abarca todo el ciclo de actividad de la entidad mediante herramientas digitales y requiere la convergencia entre IT y OT.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 416,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q47",
+      "type": "single_choice",
+      "question": "¿Qué tipo de sistema IT utiliza principalmente el departamento de Finanzas para integrar contabilidad, presupuestos y flujo de efectivo en tiempo real?",
+      "options": [
+        "LMS (Learning Management System).",
+        "ERP (Enterprise Resource Planning).",
+        "SCADA.",
+        "HIS (Hospital Information System)."
+      ],
+      "correct_answer": "ERP (Enterprise Resource Planning).",
+      "explanation": "Los sistemas ERP integran y automatizan las operaciones financieras y de negocio en una única plataforma con datos precisos y actualizados.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 417,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q48",
+      "type": "single_choice",
+      "question": "¿Qué herramienta IT utilizan los departamentos de Recursos Humanos para automatizar el reclutamiento, la nómina y la evaluación del desempeño?",
+      "options": [
+        "HRIS (Sistemas de Información de Recursos Humanos).",
+        "Actuadores industriales.",
+        "Sistemas de telemedicina.",
+        "Contratos inteligentes blockchain."
+      ],
+      "correct_answer": "HRIS (Sistemas de Información de Recursos Humanos).",
+      "explanation": "Los HRIS transforman la gestión del talento automatizando procesos como selección, nóminas, evaluación del desempeño y desarrollo profesional.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 418,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q49",
+      "type": "single_choice",
+      "question": "¿Cuál es la función principal de un sistema CRM en Marketing y Ventas?",
+      "options": [
+        "Controlar la temperatura de los hornos industriales.",
+        "Gestionar las interacciones con los clientes, segmentar el mercado y personalizar campañas para impulsar ventas y fidelidad.",
+        "Auditar el código fuente de los servidores.",
+        "Sustituir la infraestructura de red física."
+      ],
+      "correct_answer": "Gestionar las interacciones con los clientes, segmentar el mercado y personalizar campañas para impulsar ventas y fidelidad.",
+      "explanation": "Los sistemas CRM (como Salesforce o HubSpot) gestionan las relaciones con los clientes, permiten segmentación detallada y optimizan ventas y fidelización.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 419,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q50",
+      "type": "single_choice",
+      "question": "¿Qué rol dentro de la gestión IT es responsable de la estrategia tecnológica global, el presupuesto de TI y el liderazgo de la transformación digital?",
+      "options": [
+        "Soporte Técnico.",
+        "CIO (Chief Information Officer) o Director de TI.",
+        "Operario de línea de ensamblaje.",
+        "Diseñador gráfico."
+      ],
+      "correct_answer": "CIO (Chief Information Officer) o Director de TI.",
+      "explanation": "El CIO lidera la estrategia tecnológica global de la empresa, gestiona el presupuesto de TI y supervisa la integración de nuevas tecnologías.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 420,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q51",
+      "type": "single_choice",
+      "question": "¿Qué rol IT actúa en la intersección entre los procesos empresariales y la tecnología, analizando necesidades de negocio para diseñar soluciones que las soporten?",
+      "options": [
+        "Analista de Sistemas.",
+        "Técnico de mantenimiento mecánico.",
+        "Especialista en nóminas.",
+        "Auditor contable."
+      ],
+      "correct_answer": "Analista de Sistemas.",
+      "explanation": "El Analista de Sistemas estudia las necesidades del negocio y diseña o adapta sistemas IT para mejorar la eficiencia operativa.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 241,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q52",
+      "type": "single_choice",
+      "question": "¿Cuál de las siguientes parejas de herramientas corresponde a soluciones ERP pensadas especialmente para PYMES según el temario?",
+      "options": [
+        "Odoo y Zoho.",
+        "SCADA y HIS.",
+        "Google My Business y Spotify.",
+        "Jitsi y eBiblio."
+      ],
+      "correct_answer": "Odoo y Zoho.",
+      "explanation": "El temario cita SAP ERP para grandes empresas y Odoo o Zoho como ejemplos de soluciones ERP adecuadas para PYMES.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 242,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q53",
+      "type": "single_choice",
+      "question": "¿Qué tecnología permite en el sector financiero registrar transacciones de manera descentralizada e inmutable y ejecutar contratos inteligentes?",
+      "options": [
+        "Blockchain.",
+        "Realidad virtual inmersiva.",
+        "Sistemas LMS.",
+        "Sensores de humedad IoT."
+      ],
+      "correct_answer": "Blockchain.",
+      "explanation": "La tecnología blockchain registra transacciones de forma descentralizada e inmutable, reduce costes internacionales y habilita contratos inteligentes.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 243,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q54",
+      "type": "single_choice",
+      "question": "¿Qué sistemas digitales se emplean en el sector salud para centralizar el historial médico electrónico, tratamientos y flujos de trabajo hospitalarios?",
+      "options": [
+        "Sistemas de Información Hospitalaria (HIS).",
+        "Plataformas de automatización de marketing.",
+        "Sistemas SCADA.",
+        "Herramientas CAD de arquitectura."
+      ],
+      "correct_answer": "Sistemas de Información Hospitalaria (HIS).",
+      "explanation": "Los Sistemas de Información Hospitalaria (HIS) integran la historia clínica electrónica, la gestión de tratamientos y los flujos de trabajo sanitarios.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 244,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q55",
+      "type": "single_choice",
+      "question": "¿Qué aporta la combinación de realidad aumentada (AR) y realidad virtual (VR) en el sector educativo?",
+      "options": [
+        "Elimina la necesidad de evaluación del alumnado.",
+        "Permite el aprendizaje experiencial mediante simulaciones inmersivas en entornos controlados y seguros.",
+        "Sustituye por completo las plataformas LMS.",
+        "Limita el acceso educativo únicamente a clases presenciales."
+      ],
+      "correct_answer": "Permite el aprendizaje experiencial mediante simulaciones inmersivas en entornos controlados y seguros.",
+      "explanation": "La AR y la VR facilitan el aprendizaje experiencial con simulaciones complejas en entornos controlados, mejorando comprensión, retención y toma de decisiones.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 245,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q56",
+      "type": "single_choice",
+      "question": "Dentro de la Cultura Digital descrita en la presentación, ¿qué práctica se basa en empatía con el usuario, participación activa y retroalimentación continua?",
+      "options": [
+        "Diseño Centrado en Personas (DCP).",
+        "Mantenimiento correctivo.",
+        "Jerarquización vertical.",
+        "Aislamiento departamental."
+      ],
+      "correct_answer": "Diseño Centrado en Personas (DCP).",
+      "explanation": "El Diseño Centrado en Personas (DCP) se apoya en tres principios clave: empatía con el usuario, participación activa del usuario y retroalimentación continua.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 246,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q57",
+      "type": "single_choice",
+      "question": "¿Cuáles son los dos elementos clave para lograr una cultura de innovación según la presentación del tema?",
+      "options": [
+        "Rigidez y burocracia.",
+        "Creatividad y experimentación.",
+        "Individualismo y secreto.",
+        "Repetición y estandarización fija."
+      ],
+      "correct_answer": "Creatividad y experimentación.",
+      "explanation": "La presentación identifica la creatividad (formular propuestas nuevas) y la experimentación (poner a prueba las ideas) como elementos clave de la innovación.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 247,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q58",
+      "type": "single_choice",
+      "question": "¿Cuántas áreas competenciales establece el Marco de referencia europeo para las competencias digitales de los ciudadanos (DigComp)?",
+      "options": [
+        "Tres áreas.",
+        "Cinco áreas.",
+        "Siete áreas.",
+        "Diez áreas."
+      ],
+      "correct_answer": "Cinco áreas.",
+      "explanation": "DigComp establece 5 áreas: búsqueda y gestión de información y datos, comunicación y colaboración, creación de contenidos digitales, seguridad y resolución de problemas.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 248,
+        "correct_letter": "B"
+      },
+      "correct_index": 1
+    },
+    {
+      "id": "dasp_q59",
+      "type": "single_choice",
+      "question": "¿En qué área de DigComp se encuadra el uso adecuado de los derechos de autor (copyright) y licencias de propiedad intelectual?",
+      "options": [
+        "Creación de contenidos digitales.",
+        "Seguridad.",
+        "Resolución de problemas técnicos.",
+        "Búsqueda y filtrado de datos."
+      ],
+      "correct_answer": "Creación de contenidos digitales.",
+      "explanation": "Dentro de 'Creación de contenidos digitales' se incluyen el desarrollo de contenidos, su integración/reelaboración y el uso de copyright y licencias.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 249,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "dasp_q60",
+      "type": "true_false",
+      "question": "En el marco DigComp, el área de Seguridad abarca no solo la protección de dispositivos y datos personales, sino también la protección de la salud, el bienestar digital y el entorno medioambiental.",
+      "options": [
+        "Verdadero",
+        "Falso"
+      ],
+      "correct_answer": "Verdadero",
+      "explanation": "DigComp incluye en el área de Seguridad la protección de dispositivos, la protección de datos personales y privacidad, la protección de la salud y el bienestar, y la protección medioambiental.",
+      "meta": {
+        "tema": "DASP - Digitalización Aplicada a los Sectores Productivos",
+        "original_question_number": 340,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q1",
+      "type": "single_choice",
+      "question": "¿Qué constituyen esencialmente las Tecnologías Habilitadoras Digitales (THD) según el temario?",
+      "options": [
+        "Un conjunto de herramientas tecnológicas avanzadas que facilitan la transformación digital de las empresas y la sociedad, posibilitando la innovación en productos y servicios y redefiniendo la interacción con los clientes, la gestión interna y la operativa de mercado.",
+        "Instrumentos exclusivos de automatización de tareas administrativas que no influyen en la estrategia global de negocio.",
+        "Sistemas limitados únicamente al sector tecnológico sin aplicación en industrias como la manufactura, la agricultura, la salud o la educación.",
+        "Soluciones centradas solo en la sustitución de archivos en papel por documentos digitales sin modificar modelos de negocio ni procesos."
+      ],
+      "correct_answer": "Un conjunto de herramientas tecnológicas avanzadas que facilitan la transformación digital de las empresas y la sociedad, posibilitando la innovación en productos y servicios y redefiniendo la interacción con los clientes, la gestión interna y la operativa de mercado.",
+      "explanation": "El temario define las THD como herramientas tecnológicas avanzadas que facilitan la transformación digital, impulsan la innovación en productos y servicios y redefinen cómo operan, compiten y crean valor las organizaciones en múltiples sectores como la manufactura, los servicios, la educación y la salud.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 1,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q2",
+      "type": "single_choice",
+      "question": "¿Qué función cumplen los contratos inteligentes (Smart Contracts) dentro de la tecnología blockchain?",
+      "options": [
+        "Son acuerdos autoejecutables cuyas condiciones están escritas directamente en código y se ejecutan automáticamente al cumplirse condiciones preestablecidas, reduciendo costes y tiempos sin intermediarios.",
+        "Son bases de datos relacionales centralizadas gestionadas por una única autoridad financiera para validar pagos en efectivo.",
+        "Son dispositivos físicos conectados a internet que regulan automáticamente el riego agrícola y la iluminación urbana.",
+        "Son herramientas de visualización interactiva diseñadas para crear cuadros de mando a partir de datos en tiempo real."
+      ],
+      "correct_answer": "Son acuerdos autoejecutables cuyas condiciones están escritas directamente en código y se ejecutan automáticamente al cumplirse condiciones preestablecidas, reduciendo costes y tiempos sin intermediarios.",
+      "explanation": "Según el temario, los contratos inteligentes contienen sus términos directamente en líneas de código y se ejecutan de forma automática cuando se cumplen las condiciones preestablecidas, reduciendo costes y tiempos sin intermediarios y sirviendo de base para aplicaciones descentralizadas (dApps).",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 2,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q3",
+      "type": "single_choice",
+      "question": "¿Cuáles son los principales desafíos o consideraciones éticas asociados a la tecnología blockchain?",
+      "options": [
+        "La escalabilidad, el consumo energético y la privacidad.",
+        "La falta de registro distribuido y la facilidad para borrar transacciones pasadas.",
+        "La dependencia exclusiva de servidores locales sin conexión a red.",
+        "La imposibilidad de aplicarse fuera del mercado de las criptomonedas."
+      ],
+      "correct_answer": "La escalabilidad, el consumo energético y la privacidad.",
+      "explanation": "El temario señala expresamente que, junto a sus beneficios y aplicaciones en distintos sectores (como transacciones financieras, cadena de suministro, registros médicos o gestión de identidades), blockchain enfrenta desafíos como la escalabilidad, el consumo energético y cuestiones de privacidad.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 3,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q4",
+      "type": "single_choice",
+      "question": "¿Cómo se describe el papel del Internet de las Cosas (IoT) en el contexto industrial y económico del temario?",
+      "options": [
+        "Es la piedra angular de la cuarta revolución industrial, al interconectar dispositivos físicos con internet para recopilar y compartir datos en tiempo real y facilitar la sinergia entre el mundo físico y los sistemas computacionales.",
+        "Es una tecnología restringida exclusivamente a electrodomésticos del hogar sin uso en la manufactura, la agricultura o las ciudades inteligentes.",
+        "Es un modelo de prestación de servidores y software bajo demanda que sustituye por completo a los sensores y actuadores físicos.",
+        "Es un algoritmo de aprendizaje automático centrado únicamente en la detección de fraudes financieros y el análisis de textos."
+      ],
+      "correct_answer": "Es la piedra angular de la cuarta revolución industrial, al interconectar dispositivos físicos con internet para recopilar y compartir datos en tiempo real y facilitar la sinergia entre el mundo físico y los sistemas computacionales.",
+      "explanation": "El temario destaca que el IoT es la piedra angular de la cuarta revolución industrial y conecta dispositivos físicos a internet para recopilar y analizar datos en tiempo real en ámbitos cotidianos, agrícolas (riego y fertilización), urbanos (ciudades inteligentes) e industriales.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 4,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q5",
+      "type": "single_choice",
+      "question": "¿Qué diferencia caracteriza al Machine Learning (ML) frente a la programación tradicional según el temario?",
+      "options": [
+        "Utiliza grandes volúmenes de datos y algoritmos para que las máquinas aprendan y mejoren su rendimiento con la experiencia sin codificar reglas rígidas para cada caso.",
+        "Exige programar manualmente una regla explícita y fija para cada situación posible sin aprender de los datos.",
+        "Se aplica únicamente al control físico de válvulas y maquinaria industrial en entornos OT.",
+        "Funciona sin necesidad de datos ni entrenamiento previo, basándose solo en archivos estáticos."
+      ],
+      "correct_answer": "Utiliza grandes volúmenes de datos y algoritmos para que las máquinas aprendan y mejoren su rendimiento con la experiencia sin codificar reglas rígidas para cada caso.",
+      "explanation": "El temario explica que, a diferencia de la programación tradicional donde se codifican reglas específicas, el Machine Learning emplea grandes volúmenes de datos y algoritmos para que las computadoras aprendan y mejoren su rendimiento con la experiencia sin intervención humana directa.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 5,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q6",
+      "type": "single_choice",
+      "question": "¿Por qué señala el temario que el sesgo de la «estandarización» en la inteligencia artificial resulta especialmente peligroso?",
+      "options": [
+        "Porque al dar siempre la respuesta más probable y entrenar futuras versiones con información generada por la propia IA, puede producir respuestas erróneas casi imperceptibles y limitar la creatividad o innovación.",
+        "Porque impide que los sistemas de IA procesen lenguaje natural o reconozcan imágenes médicas.",
+        "Porque obliga a las empresas a comprar centros de datos físicos propios en lugar de usar la nube.",
+        "Porque elimina por completo cualquier posibilidad de sesgo de género o racial sin necesidad de revisión."
+      ],
+      "correct_answer": "Porque al dar siempre la respuesta más probable y entrenar futuras versiones con información generada por la propia IA, puede producir respuestas erróneas casi imperceptibles y limitar la creatividad o innovación.",
+      "explanation": "En el apartado de ética y sesgos de la IA, el temario indica que el sesgo de la «estandarización» —dar siempre la respuesta más probable— es el más peligroso porque, al entrenarse futuras versiones con información generada por la propia IA, puede generar errores casi imperceptibles y afectar la creatividad o innovación.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 6,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q7",
+      "type": "single_choice",
+      "question": "¿Qué representa la «Veracidad» dentro de las «5 Vs» del Big Data?",
+      "options": [
+        "La variabilidad en la calidad y precisión de los datos, lo que exige verificar su fiabilidad antes de utilizarlos para tomar decisiones.",
+        "La cantidad masiva de datos generados de forma continua por redes sociales, transacciones o sensores.",
+        "El ritmo acelerado con el que se crea nueva información cada segundo desde múltiples fuentes.",
+        "La diversidad de formatos en los que llegan los datos, como textos, imágenes, vídeos o registros de sensores."
+      ],
+      "correct_answer": "La variabilidad en la calidad y precisión de los datos, lo que exige verificar su fiabilidad antes de utilizarlos para tomar decisiones.",
+      "explanation": "Dentro de las «5 Vs» del Big Data (Volumen, Velocidad, Variedad, Veracidad y Valor), el temario define la veracidad como la variabilidad en la calidad y precisión de los datos, planteando el reto de verificar su fiabilidad antes de usarlos para tomar decisiones.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 7,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q8",
+      "type": "single_choice",
+      "question": "¿Cuál es la característica principal de Apache Spark en el análisis de Big Data según el temario?",
+      "options": [
+        "Es una plataforma de procesamiento distribuido en memoria que permite ejecutar tareas de análisis de datos —como análisis predictivo y procesamiento en tiempo real— de forma más rápida que Hadoop MapReduce.",
+        "Es una base de datos relacional tradicional diseñada exclusivamente para almacenar facturas en formato impreso.",
+        "Es un dispositivo de hardware físico instalado en vehículos para medir el consumo de combustible.",
+        "Es un protocolo de red privado utilizado únicamente para cifrar conexiones Wi-Fi públicas."
+      ],
+      "correct_answer": "Es una plataforma de procesamiento distribuido en memoria que permite ejecutar tareas de análisis de datos —como análisis predictivo y procesamiento en tiempo real— de forma más rápida que Hadoop MapReduce.",
+      "explanation": "El temario describe Apache Spark como una plataforma de procesamiento distribuido en memoria, más rápida que Hadoop MapReduce, compatible con Scala, Python y R, con bibliotecas para SQL, machine learning, gráficos y flujos, ideal para análisis predictivo y procesamiento en tiempo real.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 8,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q9",
+      "type": "single_choice",
+      "question": "¿Qué ventaja aporta el Cloud Computing tanto a grandes corporaciones como a pequeñas y medianas empresas (PYMES)?",
+      "options": [
+        "Permite acceder a recursos computacionales a través de internet con inversión inicial mínima y modelo de pago por uso, ofreciendo escalabilidad, flexibilidad y acceso a tecnologías avanzadas sin mantener infraestructura física propia.",
+        "Elimina por completo cualquier consideración sobre privacidad, cumplimiento normativo o elección de proveedor.",
+        "Obliga a adquirir y mantener servidores propios de gran tamaño antes de desplegar cualquier aplicación.",
+        "Limita el trabajo a una única ubicación física impidiendo el acceso remoto o la colaboración de equipos distribuidos."
+      ],
+      "correct_answer": "Permite acceder a recursos computacionales a través de internet con inversión inicial mínima y modelo de pago por uso, ofreciendo escalabilidad, flexibilidad y acceso a tecnologías avanzadas sin mantener infraestructura física propia.",
+      "explanation": "El temario señala que el Cloud Computing brinda recursos (servidores, almacenamiento, bases de datos, redes y software) a través de internet con pago por uso, escalabilidad, flexibilidad, trabajo remoto y acceso a tecnologías avanzadas sin grandes inversiones en infraestructura física propia.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 9,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q10",
+      "type": "single_choice",
+      "question": "¿Cuál es el triple propósito primordial de la ciberseguridad según el temario?",
+      "options": [
+        "Asegurar la integridad, proteger la confidencialidad y preservar la disponibilidad de la información y los recursos críticos.",
+        "Sustituir las políticas de control de acceso, eliminar las copias de seguridad y desactivar los cortafuegos.",
+        "Aumentar el tamaño de los archivos en tránsito, reducir la velocidad de las redes y evitar el cumplimiento normativo.",
+        "Limitar la protección únicamente a los correos electrónicos promocionales sin cubrir infraestructuras críticas ni datos personales."
+      ],
+      "correct_answer": "Asegurar la integridad, proteger la confidencialidad y preservar la disponibilidad de la información y los recursos críticos.",
+      "explanation": "El temario establece que el propósito primordial de la ciberseguridad es triple: asegurar la integridad (información correcta y sin alteraciones), proteger la confidencialidad (acceso restringido a personas autorizadas) y preservar la disponibilidad (acceso oportuno para usuarios legítimos).",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 10,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q11",
+      "type": "single_choice",
+      "question": "¿En qué consiste un ataque de Man-in-the-Middle (MitM) según el temario?",
+      "options": [
+        "En la interceptación y posible alteración no autorizada de la comunicación entre dos partes sin su conocimiento, por ejemplo en redes Wi-Fi públicas inseguras.",
+        "En la inundación de un sistema o red con tráfico masivo desde múltiples equipos comprometidos para dejarlo inaccesible.",
+        "En el uso no autorizado de los recursos informáticos de la víctima para minar criptomonedas.",
+        "En el escaneo periódico de archivos locales para eliminar virus o troyanos detectados."
+      ],
+      "correct_answer": "En la interceptación y posible alteración no autorizada de la comunicación entre dos partes sin su conocimiento, por ejemplo en redes Wi-Fi públicas inseguras.",
+      "explanation": "El temario define los ataques Man-in-the-Middle (MitM) como aquellos en los que un agente malicioso intercepta y posiblemente altera la comunicación entre dos partes sin su conocimiento, lo cual puede ocurrir en redes inseguras como las Wi-Fi públicas.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 11,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q12",
+      "type": "single_choice",
+      "question": "En el caso práctico de BK Systems sobre el desarrollo de productos y servicios, ¿qué propone Vindio respecto a la ciberseguridad?",
+      "options": [
+        "Incorporar características de seguridad avanzadas directamente en el diseño de los productos, utilizando cifrado de datos y protocolos seguros de comunicación para proteger la privacidad y los datos de los usuarios.",
+        "Retrasar la seguridad hasta después de lanzar los productos al mercado para priorizar la rapidez de comercialización sin cifrado.",
+        "Centralizar los pedidos personalizados en línea sin proteger las comunicaciones de los dispositivos conectados.",
+        "Sustituir los protocolos seguros por redes abiertas para facilitar el intercambio de datos sin restricciones."
+      ],
+      "correct_answer": "Incorporar características de seguridad avanzadas directamente en el diseño de los productos, utilizando cifrado de datos y protocolos seguros de comunicación para proteger la privacidad y los datos de los usuarios.",
+      "explanation": "En el caso práctico de BK Systems (apartado 3), Vindio propone incorporar características de seguridad avanzadas directamente en el diseño de los productos, empleando cifrado de datos y protocolos seguros de comunicación para proteger la privacidad y los datos de los usuarios.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 12,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q13",
+      "type": "single_choice",
+      "question": "¿Cuál es uno de los desafíos ambientales asociados al crecimiento de las THD señalados en el temario?",
+      "options": [
+        "El aumento de la demanda energética —especialmente en centros de datos por servidores y refrigeración—, la presión sobre recursos naturales no renovables y la generación de residuos electrónicos difíciles de gestionar.",
+        "La imposibilidad de utilizar sensores IoT para optimizar el consumo energético en edificios o cadenas de suministro.",
+        "La reducción total de residuos electrónicos sin necesidad de programas de reciclaje, reacondicionamiento o prolongación de la vida útil.",
+        "La eliminación de cualquier impacto ambiental derivado de la fabricación de componentes electrónicos."
+      ],
+      "correct_answer": "El aumento de la demanda energética —especialmente en centros de datos por servidores y refrigeración—, la presión sobre recursos naturales no renovables y la generación de residuos electrónicos difíciles de gestionar.",
+      "explanation": "El temario expone que el aumento de dispositivos conectados y servicios en la nube incrementa la demanda energética (especialmente en centros de datos por servidores y refrigeración), presiona sobre recursos naturales no renovables y genera residuos electrónicos difíciles de reciclar y gestionar.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 13,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q14",
+      "type": "single_choice",
+      "question": "En el proceso de tres pasos para explorar nuevos mercados con Big Data e IA, ¿qué ocurre en el segundo paso?",
+      "options": [
+        "Se aplican algoritmos de IA y técnicas de Machine Learning a los datos recopilados para descubrir insights, identificando patrones, tendencias y preferencias ocultas.",
+        "Se recolectan por primera vez los volúmenes masivos de datos desde redes sociales, transacciones en línea y dispositivos IoT.",
+        "Se fabrican y distribuyen físicamente los productos sin analizar el comportamiento ni las preferencias de los usuarios.",
+        "Se desactivan los sistemas de recomendación personalizados para mostrar siempre el mismo catálogo genérico."
+      ],
+      "correct_answer": "Se aplican algoritmos de IA y técnicas de Machine Learning a los datos recopilados para descubrir insights, identificando patrones, tendencias y preferencias ocultas.",
+      "explanation": "El temario detalla que el primer paso es la recolección y análisis de datos masivos, el segundo es la aplicación de algoritmos de IA y Machine Learning para descubrir insights (patrones, tendencias y preferencias ocultas) y el tercero es el desarrollo de productos y servicios personalizados.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 14,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q15",
+      "type": "single_choice",
+      "question": "¿Cuál es el primer paso de la metodología para elaborar informes sobre la integración de THD según el temario?",
+      "options": [
+        "La definición de objetivos, identificando claramente los propósitos del informe (como evaluar eficiencia operativa, impacto competitivo o sostenibilidad).",
+        "La presentación del informe final en un panel interactivo antes de analizar los datos.",
+        "La recolección de datos desde sensores, sistemas IT y feedback de clientes como actividad inicial obligatoria.",
+        "La aplicación de análisis de regresión y cluster sin haber establecido previamente qué se desea medir."
+      ],
+      "correct_answer": "La definición de objetivos, identificando claramente los propósitos del informe (como evaluar eficiencia operativa, impacto competitivo o sostenibilidad).",
+      "explanation": "El temario establece que el primer paso en la metodología de elaboración de informes es la definición de objetivos (identificar propósitos como eficiencia operativa, competitividad o sostenibilidad), seguido por recolección de datos, análisis de datos, evaluación de resultados, recomendaciones y presentación de informes.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 15,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    },
+    {
+      "id": "tema2_dasp_q16",
+      "type": "single_choice",
+      "question": "¿Cuál de los siguientes ejes forma parte de la preparación estratégica para la era digital descrita en el temario?",
+      "options": [
+        "El fortalecimiento de la seguridad cibernética (incluyendo marcos como Zero Trust y cifrado), el desarrollo de talento y capacitación continua, la adopción de prácticas sostenibles y éticas, y la planificación estratégica para la integración tecnológica.",
+        "La reducción de la formación continua de los empleados para centrarse únicamente en la compra de hardware obsoleto.",
+        "La confianza automática en todos los dispositivos internos sin verificar su identidad ni autorización.",
+        "La separación total entre la estrategia tecnológica y las consideraciones éticas, ambientales y de equidad en el acceso."
+      ],
+      "correct_answer": "El fortalecimiento de la seguridad cibernética (incluyendo marcos como Zero Trust y cifrado), el desarrollo de talento y capacitación continua, la adopción de prácticas sostenibles y éticas, y la planificación estratégica para la integración tecnológica.",
+      "explanation": "En el apartado 5 (Preparación estratégica para la era digital), el temario indica que las organizaciones deben adoptar un enfoque estratégico basado en el fortalecimiento de la seguridad cibernética (como Zero Trust y encriptación), el desarrollo de talento y capacitación continua, la adopción de prácticas sostenibles y éticas, y la planificación estratégica para la integración tecnológica.",
+      "meta": {
+        "tema": "TEMA 2. DASP - Impulsores de la transformación digital: Caracterización de tecnologías habilitadoras digitales",
+        "original_question_number": 16,
+        "correct_letter": "A"
+      },
+      "correct_index": 0
+    }
+  ]
+}
