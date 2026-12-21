@@ -1059,6 +1059,196 @@
     "correct_letter": "B"
   },
   "correct_index": 1
+},
+    {
+"id": "socioafectivo_q1",
+"type": "single_choice",
+"question": "¿A qué nos referimos cuando hablamos de empatía?",
+"options": [
+"Valoración generalmente positiva de sí mismo o sí misma.",
+"Capacidad de percibir y sentir directamente y de manera intensa las emociones de otra persona, cómo se siente, independientemente de compartir su visión de las cosas.",
+"Tanto la opción primera como la segunda son correctas.",
+"Ninguna opción anterior es correcta."
+],
+"correct_answer": "Capacidad de percibir y sentir directamente y de manera intensa las emociones de otra persona, cómo se siente, independientemente de compartir su visión de las cosas.",
+"explanation": "La empatía consiste en reconocer y compartir afectivamente el estado emocional de otra persona sin necesidad de estar de acuerdo con su postura. La opción a describe la autoestima, por lo que c queda descartada.",
+"meta": {
+"tema": "Desarrollo socioafectivo",
+"original_question_number": 1,
+"correct_letter": "B"
+},
+"correct_index": 1
+},
+{
+"id": "socioafectivo_q2",
+"type": "single_choice",
+"question": "¿En qué etapa según Freud se produce el Complejo de Edipo?",
+"options": [
+"En la etapa oral.",
+"En la etapa fálica.",
+"En la etapa anal.",
+"En las tres etapas anteriores."
+],
+"correct_answer": "En la etapa fálica.",
+"explanation": "En la teoría psicosexual de Sigmund Freud (oral, anal, fálica, latencia y genital), el complejo de Edipo (y su equivalente en niñas, a menudo denominado complejo de Electra en la tradición posterior) se sitúa en la etapa fálica (aproximadamente entre los 3 y los 6 años).",
+"meta": {
+"tema": "Desarrollo socioafectivo",
+"original_question_number": 2,
+"correct_letter": "B"
+},
+"correct_index": 1
+},
+{
+"id": "socioafectivo_q3",
+"type": "single_choice",
+"question": "¿Cuáles son las características de las emociones socio-morales?",
+"options": [
+"Son emociones tales como la culpa, el orgullo...",
+"La empatía es indispensable para el desarrollo moral.",
+"Las opciones pro,era y segunda son correctas.",
+"La opción c) es correcta y además las emociones socio-morales aparecen sobre el cuarto y quinto año de vida."
+],
+"correct_answer": "La opción c) es correcta y además las emociones socio-morales aparecen sobre el cuarto y quinto año de vida.",
+"explanation": "Las emociones autoconscientes o socio-morales (culpa, vergüenza, orgullo) requieren autorrepresentación y empatía, y suelen consolidarse a partir de los 3–5 años (en este tipo de temarios de educación infantil se suele señalar su aparición en torno al cuarto y quinto año).",
+"meta": {
+"tema": "Desarrollo socioafectivo",
+"original_question_number": 3,
+"correct_letter": "D"
+},
+"correct_index": 3
+},
+{
+"id": "socioafectivo_q4",
+"type": "single_choice",
+"question": "En relación al desarrollo moral de los niños y niñas, los profesionales en el campo de atención directa en el aula, deben tener en cuenta entre otras cosas:",
+"options": [
+"Aprovechar las situaciones de la vida cotidiana, escolar y familiar.",
+"La relación con los familiares.",
+"La opción primera y segunda son correctas.",
+"La opción c) es correcta y además tenemos en cuenta no fomentar el trabajo en equipo."
+],
+"correct_answer": "La opción primera y segunda son correctas.",
+"explanation": "El desarrollo moral se trabaja en la interacción cotidiana (escuela, familia y entorno) y en coordinación con las familias. La opción d contradice los principios pedagógicos habituales al proponer no fomentar el trabajo en equipo.",
+"meta": {
+"tema": "Desarrollo socioafectivo",
+"original_question_number": 4,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "socioafectivo_q5",
+"type": "single_choice",
+"question": "¿Cuáles son indicadores físicos del abuso sexual?",
+"options": [
+"Agitación extrema.",
+"Llanto excesivo sin razón aparente.",
+"Miedos repentinos o fobias.",
+"Enfermedades transmitidas sexualmente."
+],
+"correct_answer": "Enfermedades transmitidas sexualmente.",
+"explanation": "En los protocolos de detección de maltrato/abuso infantil, las infecciones o enfermedades de transmisión sexual (no atribuibles a transmisión perinatal legítima o a otros mecanismos documentados) se clasifican como indicadores físicos/médicos. Las opciones a, b y c corresponden a indicadores conductuales o emocionales.",
+"meta": {
+"tema": "Desarrollo socioafectivo",
+"original_question_number": 5,
+"correct_letter": "D"
+},
+"correct_index": 3
+},
+{
+"id": "socioafectivo_q6",
+"type": "single_choice",
+"question": "El sexo de un individuo viene determinado por:",
+"options": [
+"El código genético, las hormonas sexuales, la anatomía sexual y las características sexuales secundarias.",
+"El código genético, las hormonas sexuales, la anatomía sexual y la identidad de género.",
+"El código genético, las hormonas sexuales, el papel de género y la identidad de género.",
+"Ninguna opción anterior es correcta."
+],
+"correct_answer": "El código genético, las hormonas sexuales, la anatomía sexual y las características sexuales secundarias.",
+"explanation": "El sexo biológico se define por componentes anatómicos y fisiológicos (cromosomas/genética, gónadas/hormonas, genitales y caracteres sexuales secundarios). La identidad de género y el rol/papel de género pertenecen a la dimensión psicosocial y cultural, no a la definición biológica estricta del sexo.",
+"meta": {
+"tema": "Desarrollo socioafectivo",
+"original_question_number": 6,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "socioafectivo_q7",
+"type": "single_choice",
+"question": "Según Lawrence Kohlberg, en el nivel preconvencional se producen dos estadios. ¿Cuáles son dichos estadios?",
+"options": [
+"Obediencia y miedo al castigo y Favorecer los propios intereses.",
+"Favorecer los propios intereses y expectativas interpersonales.",
+"Normas sociales establecidas y miedo al castigo.",
+"Derechos prioritarios y favorecer los propios intereses."
+],
+"correct_answer": "Obediencia y miedo al castigo y Favorecer los propios intereses.",
+"explanation": "En el nivel preconvencional de Lawrence Kohlberg se encuentran el estadio 1 (orientación hacia la obediencia y el castigo) y el estadio 2 (hedonismo instrumental / intercambio o «favorecer los propios intereses»). Las expectativas interpersonales y las normas sociales corresponden al nivel convencional; los derechos prioritarios, al postconvencional.",
+"meta": {
+"tema": "Desarrollo socioafectivo",
+"original_question_number": 7,
+"correct_letter": "A"
+},
+"correct_index": 0
+},
+{
+"id": "socioafectivo_q8",
+"type": "single_choice",
+"question": "El ser humano se considera sexual:",
+"options": [
+"Desde su nacimiento hasta las 65 años.",
+"Desde su nacimiento hasta el final de su vida.",
+"A partir de los 14 aproximadamente hasta los 80 años.",
+"Desde los 14 años hasta los 65 años aproximadamente."
+],
+"correct_answer": "Desde su nacimiento hasta el final de su vida.",
+"explanation": "Desde la sexología y la psicología del desarrollo, la sexualidad es una dimensión constitutiva del ser humano a lo largo de todo el ciclo vital, no limitada a una franja etaria ni extinguida en la vejez.",
+"meta": {
+"tema": "Desarrollo socioafectivo",
+"original_question_number": 8,
+"correct_letter": "B"
+},
+"correct_index": 1
+},
+{
+"id": "socioafectivo_q9",
+"type": "single_choice",
+"question": "¿Cuáles son los factores que Piaget considera que influyen en el desarrollo moral de los niños y niñas?",
+"options": [
+"El desarrollo de la inteligencia, la relación entre iguales y la dependencia progresiva de las normas que imponen las personas adultas.",
+"El desarrollo de la inteligencia, la relación con sus profesores y profesoras.",
+"El desarrollo de la inteligencia, la relación entre iguales y la independencia progresiva de las normas que imponen las personas adultas.",
+"Las relaciones entre iguales y el desarrollo de la inteligencia."
+],
+"correct_answer": "El desarrollo de la inteligencia, la relación entre iguales y la independencia progresiva de las normas que imponen las personas adultas.",
+"explanation": "En El criterio moral en el niño, Jean Piaget vincula el tránsito de la moral heterónoma a la moral autónoma con la maduración cognitiva (desarrollo de la inteligencia), la cooperación entre iguales y la autonomía/independencia progresiva frente a la norma adulta impuesta.",
+"meta": {
+"tema": "Desarrollo socioafectivo",
+"original_question_number": 9,
+"correct_letter": "C"
+},
+"correct_index": 2
+},
+{
+"id": "socioafectivo_q10",
+"type": "single_choice",
+"question": "¿Quién destacó en la teoría de la antropología cultural?",
+"options": [
+"Freud.",
+"Piaget.",
+"Bandura.",
+"Malinowski"
+],
+"correct_answer": "Malinowski",
+"explanation": "Bronisław Malinowski es una figura central de la antropología social y cultural (funcionalismo y trabajo de campo etnográfico). Freud pertenece al psicoanálisis; Piaget, a la epistemología genética/psicología evolutiva; y Bandura, a la teoría cognitivo-social del aprendizaje.",
+"meta": {
+"tema": "Desarrollo socioafectivo",
+"original_question_number": 10,
+"correct_letter": "D"
+},
+"correct_index": 3
 }
 
   ]
